@@ -1,15 +1,14 @@
 {
-    "versionCode":  25,
-    "versionName":  "4.7.0",
-    "releaseDate":  "2026-12-04T17:10:41.3138458Z",
+    "versionCode":  26,
+    "versionName":  "4.7.1",
+    "releaseDate":  "2026-12-04T23:04:53.1918833Z",
     "changelog":  [
-                      "Rendimiento mucho más rápido: hojas y formularios instantáneos, personalización fluida en Ajustes y agenda/calendario acelerados.",
-                      "Notificaciones que respetan tu horario de sueño, resumen matutino opcional y acceso directo a cada sección al tocarlas.",
-                      "Notas con buscador, fijado y «Convertir en tarea»; Hábitos con vista de 7 días; Recordatorios editables; limpieza en Tareas y Ajustes más compacto.",
-                      "Life IA con respuestas locales instantáneas sin Gemini («¿Qué hago ahora?» y «Resumen de hoy») y vista previa visual antes de confirmar cambios de apariencia.",
+                      "Teclado estable en Life, formularios, hojas y Ajustes: corregido el bucle en Android donde el teclado aparecía y desaparecía al escribir.",
+                      "Flujo de Life renovado: barra rápida siempre a 1 toque («¿Qué hago ahora?», «Resumen de hoy», «Organizar hoy», «Revisar semana», «Armonizar tema») y sugerencias contextuales según tu agenda.",
+                      "Sincronización automática de los calendarios vinculados del teléfono al abrir o volver a LifeOS (solo lectura, configurable en Calendarios del teléfono y Ajustes).",
                       "Exporta una copia desde Ajustes antes de actualizar."
                   ],
-    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.0/LIFEOS-4.7.0-code25-arm64-v8a+x86_64-35b6ade9-20261204-140658-80db254c-review.apk",
-    "sha256":  "42083fcdda3da20a8894b220cf0ae224f28a81629d07ffc376445cbf870ed29a",
-    "sizeBytes":  55869980
+    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.1/LIFEOS-4.7.1-code26-arm64-v8a+x86_64-aca7455e-20261204-194542-485000bb-review.apk",
+    "sha256":  "bd0bf6903df8a58f56155f04b00326b0158c1267a94db22a3d98fca3b8fc5989",
+    "sizeBytes":  55881808
 }
