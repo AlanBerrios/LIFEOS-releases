@@ -34,6 +34,12 @@ Antes de actualizar, **exporta una copia desde Ajustes**. Para actualizar: **Aju
 
 Historial completo en [CHANGELOG.md](CHANGELOG.md).
 
+## Documentación técnica
+
+- [Arquitectura](docs/arquitectura.md): piezas, flujo de datos y límites conocidos.
+- [Decisiones (ADR)](docs/decisiones): datos locales y asistente opcional.
+- [Roadmap](docs/roadmap.md): próximos hitos.
+
 ## Una mirada a LifeOS
 
 Galería conservada de la revisión 4.3.4, registrada en un emulador Android con datos de ejemplo. La apariencia puede variar según el tema, el color y tu teléfono. Estas imágenes no sustituyen las pruebas en un teléfono físico.
