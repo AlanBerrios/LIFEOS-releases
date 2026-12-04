@@ -1,13 +1,15 @@
 {
-  "versionCode": 24,
-  "versionName": "4.6.2",
-  "releaseDate": "2026-11-25T18:51:02.0461458Z",
-  "changelog": [
-    "LifeOS prepara Calendario, Tareas, Hábitos y Más mientras muestra la pantalla de carga, en vez de esperar al primer toque.",
-    "Se quitó la pausa fija de arranque. La duración de la carga puede variar según el teléfono.",
-    "Exporta una copia desde Ajustes antes de actualizar."
-  ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.6.2/LIFEOS-4.6.2-code24-arm64-v8a+x86_64-0596c3b6-20261125-154436-04ae2b1e-review.apk",
-  "sha256": "4d39ac918c63872e5b11b22dd7a75bbbe99cbe305d1b371253ce3ee32dd126f6",
-  "sizeBytes": 55828028
+    "versionCode":  25,
+    "versionName":  "4.7.0",
+    "releaseDate":  "2026-12-04T17:10:41.3138458Z",
+    "changelog":  [
+                      "Rendimiento mucho más rápido: hojas y formularios instantáneos, personalización fluida en Ajustes y agenda/calendario acelerados.",
+                      "Notificaciones que respetan tu horario de sueño, resumen matutino opcional y acceso directo a cada sección al tocarlas.",
+                      "Notas con buscador, fijado y «Convertir en tarea»; Hábitos con vista de 7 días; Recordatorios editables; limpieza en Tareas y Ajustes más compacto.",
+                      "Life IA con respuestas locales instantáneas sin Gemini («¿Qué hago ahora?» y «Resumen de hoy») y vista previa visual antes de confirmar cambios de apariencia.",
+                      "Exporta una copia desde Ajustes antes de actualizar."
+                  ],
+    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.0/LIFEOS-4.7.0-code25-arm64-v8a+x86_64-35b6ade9-20261204-140658-80db254c-review.apk",
+    "sha256":  "42083fcdda3da20a8894b220cf0ae224f28a81629d07ffc376445cbf870ed29a",
+    "sizeBytes":  55869980
 }
