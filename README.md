@@ -12,7 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlanBerrios/LIFEOS-releases/releases/tag/v4.6.2"><strong>Descargar LifeOS 4.6.2</strong></a>
+  <a href="https://github.com/AlanBerrios/LIFEOS-releases/releases/tag/v4.7.0"><strong>Descargar LifeOS 4.7.0</strong></a>
+  &nbsp; · &nbsp;
+  <a href="CHANGELOG.md">Historial de cambios</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/AlanBerrios/LIFEOS-releases/releases">Todas las versiones</a>
   &nbsp; · &nbsp;
@@ -21,32 +23,16 @@
 
 ---
 
-## Novedades en 4.6.2
+## Novedades en 4.7.0
 
-LifeOS prepara sus pestañas mientras muestra la pantalla de carga, en lugar
-de montarlas al primer toque. La duración del arranque puede variar según
-el teléfono. Para actualizar: **Ajustes → Buscar actualizaciones**.
+- **Rendimiento:** apertura casi instantánea de formularios y hojas, personalización fluida en Ajustes y agenda y calendario más rápidos.
+- **Notificaciones más respetuosas:** respetan tu horario de sueño por defecto, incluyen un resumen matutino opcional y abren la sección correspondiente al tocarlas.
+- **Flujo diario:** buscador, fijado y «Convertir en tarea» en Notas; vista de los últimos 7 días en Hábitos; edición directa de Recordatorios; limpieza de tareas completadas antiguas; secciones secundarias plegables en Ajustes.
+- **Life IA:** respuestas locales instantáneas sin Gemini («¿Qué hago ahora?» y «Resumen de hoy») y vista previa antes de confirmar cambios de apariencia.
 
-### Cambios de 4.6.1
+Antes de actualizar, **exporta una copia desde Ajustes**. Para actualizar: **Ajustes → Buscar actualizaciones**. Esta es una versión de revisión; la prueba en teléfono físico sigue pendiente.
 
-Hoy y Tareas son más compactos, con mejor proporción de texto y controles.
-La isla de navegación y «Ahora» recuperan vidrio sutil sin desenfoque en vivo.
-Se redujo trabajo innecesario al abrir formularios, filtrar y escribir;
-la latencia en teléfono aún requiere validación.
-
-Abre LifeOS o pulsa **Ajustes → Buscar actualizaciones**. Exporta una copia
-antes de actualizar. Esta es una versión de revisión.
-
-### Cambios de 4.6.0
-
-- Hoy destaca la accion que toca: organizar, empezar o registrar avance.
-- Tareas, calendario, ajustes y el chat de Life tienen una interfaz mas clara.
-- Los formularios muestran lo esencial y la guia te acompana hasta guardar.
-- Mejor lectura con letra grande y accesos que se reorganizan cuando falta espacio.
-
-Abre LifeOS o pulsa **Ajustes → Buscar actualizaciones**. Exporta una copia
-antes de actualizar y guarda cualquier formulario antes de cambiar el tamano
-de letra. Esta es una version de revision; falta aceptacion en telefono fisico.
+Historial completo en [CHANGELOG.md](CHANGELOG.md).
 
 ## Una mirada a LifeOS
 
