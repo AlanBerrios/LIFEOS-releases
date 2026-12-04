@@ -94,7 +94,7 @@ Las sesiones de preparación son estimaciones: respetan el descanso, el sueño y
 
 ## Instalar o actualizar
 
-1. **Exporta una copia desde Ajustes** y abre la [versión de revisión 4.5.1](https://github.com/AlanBerrios/LIFEOS-releases/releases/tag/v4.5.1) desde tu teléfono.
+1. **Exporta una copia desde Ajustes** y abre la [versión de revisión 4.7.0](https://github.com/AlanBerrios/LIFEOS-releases/releases/tag/v4.7.0) desde tu teléfono.
 2. En **Assets**, descarga el archivo terminado en `-review.apk`. No descargues los archivos **Source code**.
 3. Abre la APK y, si Android lo pide, autoriza la instalación desde ese navegador o gestor de archivos.
 4. Confirma **Instalar** o **Actualizar** en el instalador de Android.
