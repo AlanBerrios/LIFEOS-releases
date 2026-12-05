@@ -1,14 +1,14 @@
 {
-    "versionCode":  26,
-    "versionName":  "4.7.1",
-    "releaseDate":  "2026-12-04T23:04:53.1918833Z",
+    "versionCode":  27,
+    "versionName":  "4.7.2",
+    "releaseDate":  "2026-12-05T02:14:23Z",
     "changelog":  [
-                      "Teclado estable en Life, formularios, hojas y Ajustes: corregido el bucle en Android donde el teclado aparecía y desaparecía al escribir.",
-                      "Flujo de Life renovado: barra rápida siempre a 1 toque («¿Qué hago ahora?», «Resumen de hoy», «Organizar hoy», «Revisar semana», «Armonizar tema») y sugerencias contextuales según tu agenda.",
-                      "Sincronización automática de los calendarios vinculados del teléfono al abrir o volver a LifeOS (solo lectura, configurable en Calendarios del teléfono y Ajustes).",
+                      "Estabilidad en Android: corregidos los cierres inesperados al abrir/cerrar hojas, animar filas en Hoy y reanudar la app desde segundo plano.",
+                      "Life: las acciones rÃ¡pidas ahora muestran en el chat la acciÃ³n que pulsaste y mejoran los mensajes y reparaciones de la API de Gemini (adiÃ³s al error crÃ­ptico Â«0 de 3Â» en apariencia).",
+                      "Calendario: nueva opciÃ³n para restablecer el calendario de LifeOS de fÃ¡brica y sincronizar desde cero con los calendarios locales del telÃ©fono sin tocar tareas, rutinas, hÃ¡bitos ni notas.",
                       "Exporta una copia desde Ajustes antes de actualizar."
                   ],
-    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.1/LIFEOS-4.7.1-code26-arm64-v8a+x86_64-aca7455e-20261204-194542-485000bb-review.apk",
-    "sha256":  "bd0bf6903df8a58f56155f04b00326b0158c1267a94db22a3d98fca3b8fc5989",
-    "sizeBytes":  55881808
+    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.2/LIFEOS-4.7.2-code27-arm64-v8a+x86_64-786b7cc7-20261205-021208-923e3ab8-review.apk",
+    "sha256":  "923e3ab8f216f1144292bd95152fcaa6ba398718c6275fafc0038871095a2ae0",
+    "sizeBytes":  55918628
 }
