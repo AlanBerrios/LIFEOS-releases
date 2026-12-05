@@ -1,14 +1,14 @@
 {
-    "versionCode":  27,
-    "versionName":  "4.7.2",
-    "releaseDate":  "2026-12-05T02:14:23Z",
+    "versionCode":  28,
+    "versionName":  "4.7.3",
+    "releaseDate":  "2026-12-05T15:19:59Z",
     "changelog":  [
-                      "Estabilidad en Android: corregidos los cierres inesperados al abrir/cerrar hojas, animar filas en Hoy y reanudar la app desde segundo plano.",
-                      "Life: las acciones rÃ¡pidas ahora muestran en el chat la acciÃ³n que pulsaste y mejoran los mensajes y reparaciones de la API de Gemini (adiÃ³s al error crÃ­ptico Â«0 de 3Â» en apariencia).",
-                      "Calendario: nueva opciÃ³n para restablecer el calendario de LifeOS de fÃ¡brica y sincronizar desde cero con los calendarios locales del telÃ©fono sin tocar tareas, rutinas, hÃ¡bitos ni notas.",
+                      "Calendario rediseÃ±ado en vistas Mensual, Semanal y Diaria (estilo 21st.dev): grilla fina, indicadores multicolor por dÃ­a, bloques tintados con riel lateral, lÃ­nea de hora actual en vivo y tira semanal interactiva en vista Diaria.",
+                      "CreaciÃ³n rÃ¡pida de eventos: toca cualquier hora libre en vista Semanal o Diaria para crear un evento justo en esa franja; Â«Nuevo eventoÂ» ahora pre-rellena automÃ¡ticamente el dÃ­a seleccionado.",
+                      "Nuevo interruptor Â«Todo el dÃ­aÂ» en eventos (para cumpleaÃ±os, feriados o recordatorios sin hora) y filtro rÃ¡pido en Calendario (Todo Â· Eventos Â· Tareas).",
                       "Exporta una copia desde Ajustes antes de actualizar."
                   ],
-    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.2/LIFEOS-4.7.2-code27-arm64-v8a+x86_64-786b7cc7-20261205-021208-923e3ab8-review.apk",
-    "sha256":  "923e3ab8f216f1144292bd95152fcaa6ba398718c6275fafc0038871095a2ae0",
-    "sizeBytes":  55918628
+    "apkUrl":  "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.3/LIFEOS-4.7.3-code28-arm64-v8a+x86_64-9bf5c54d-20261205-151832-943f835d-review.apk",
+    "sha256":  "943f835dd91b01bfcacc99a7879f362483aa6b5d3ceec0c2077f46ce3e22b575",
+    "sizeBytes":  55938520
 }
