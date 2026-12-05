@@ -1,13 +1,15 @@
 {
-  "versionCode": 29,
-  "versionName": "4.7.4",
-  "releaseDate": "2026-12-05T16:09:20Z",
+  "versionCode": 30,
+  "versionName": "4.7.5",
+  "releaseDate": "2026-12-05T16:41:24Z",
   "changelog": [
-    "Teclado 100% nativo en Android: reemplazado react-native-keyboard-controller por WindowInsetsCompat.Type.ime() directo en MainActivity.kt, eliminando de raíz el bucle donde el teclado aparecía y desaparecía y el cierre inesperado tras unos segundos.",
-    "Sin parpadeos ni glitches en la pantalla de fondo: la barra de navegación inferior ya no se desmonta al abrir el teclado desde Life ni al escribir en formularios.",
+    "Aviso automático de nuevas versiones: LifeOS te envía una notificación (en segundo plano y al abrir la app) cuando sale una actualización, con botón directo para ver los cambios e instalarla.",
+    "Recordatorios de tareas con nombre real: los avisos de pendientes y tareas importantes ahora indican exactamente qué tarea falta, su duración y vencimiento, e incluyen acciones rápidas (Iniciar ahora / Posponer 15 min).",
+    "Recordatorios inteligentes de estudio y evaluaciones: detecta pruebas, controles, entregas o defensas próximas (incluso desde calendarios vinculados) y te propone planificar sesiones de estudio con Life respetando tu horario de sueño.",
+    "Mejora integral de notificaciones: canales independientes en Android (tareas, estudio, actualizaciones y avisos silenciosos), eventos recurrentes con ubicación, notas con vista previa, hábitos con racha y resumen matutino con tu prioridad del día y evaluaciones próximas.",
     "Exporta una copia desde Ajustes antes de actualizar."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.4/LIFEOS-4.7.4-code29-arm64-v8a+x86_64-03495cdc-20261205-160916-a0a4a43a-review.apk",
-  "sha256": "a0a4a43a733f4bd5fd16f64665bfe001415f92ecf1235317c0dbb50cc036e74d",
-  "sizeBytes": 55880056
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.5/LIFEOS-4.7.5-code30-arm64-v8a+x86_64-f521e0ce-20261205-164121-bf2e89ce-review.apk",
+  "sha256": "bf2e89ce91c24f6d1281a76a560ee1f827669bc610d19fe0d795a0721cef4db7",
+  "sizeBytes": 55901124
 }
