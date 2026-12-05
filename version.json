@@ -1,14 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "4.7.3",
-  "releaseDate": "2026-12-05T15:19:59Z",
+  "versionCode": 29,
+  "versionName": "4.7.4",
+  "releaseDate": "2026-12-05T16:09:20Z",
   "changelog": [
-    "Calendario rediseñado en vistas Mensual, Semanal y Diaria (estilo 21st.dev): grilla fina, indicadores multicolor por día, bloques tintados con riel lateral, línea de hora actual en vivo y tira semanal interactiva en vista Diaria.",
-    "Creación rápida de eventos: toca cualquier hora libre en vista Semanal o Diaria para crear un evento justo en esa franja; «Nuevo evento» ahora pre-rellena automáticamente el día seleccionado.",
-    "Nuevo interruptor «Todo el día» en eventos (para cumpleaños, feriados o recordatorios sin hora) y filtro rápido en Calendario (Todo · Eventos · Tareas).",
+    "Teclado 100% nativo en Android: reemplazado react-native-keyboard-controller por WindowInsetsCompat.Type.ime() directo en MainActivity.kt, eliminando de raíz el bucle donde el teclado aparecía y desaparecía y el cierre inesperado tras unos segundos.",
+    "Sin parpadeos ni glitches en la pantalla de fondo: la barra de navegación inferior ya no se desmonta al abrir el teclado desde Life ni al escribir en formularios.",
     "Exporta una copia desde Ajustes antes de actualizar."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.3/LIFEOS-4.7.3-code28-arm64-v8a+x86_64-9bf5c54d-20261205-151832-943f835d-review.apk",
-  "sha256": "943f835dd91b01bfcacc99a7879f362483aa6b5d3ceec0c2077f46ce3e22b575",
-  "sizeBytes": 55938520
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.7.4/LIFEOS-4.7.4-code29-arm64-v8a+x86_64-03495cdc-20261205-160916-a0a4a43a-review.apk",
+  "sha256": "a0a4a43a733f4bd5fd16f64665bfe001415f92ecf1235317c0dbb50cc036e74d",
+  "sizeBytes": 55880056
 }
