@@ -1,19 +1,19 @@
 {
-  "versionCode": 32,
-  "versionName": "4.9.0",
-  "releaseDate": "2026-12-23T00:05:31Z",
+  "versionCode": 33,
+  "versionName": "4.10.0",
+  "releaseDate": "2026-12-23T02:39:28Z",
   "changelog": [
-    "Conoce a Life: ahora es el logo y la mascota de LifeOS. Su brote crece con cada tarea o hábito que terminas y florece cuando completas el día. Te saluda, te acompaña en Hoy, celebra contigo y nunca te reprocha.",
-    "Imagen nueva de punta a punta: icono, pantalla de inicio, colores y fondos. Tu app es el jardín donde vive Life, y en «Cielo» el sol sale y se pone según la hora.",
-    "Menú inferior renovado: más claro, con Life siempre a mano para conversar.",
-    "Progreso en una sola pantalla: qué hiciste, tu constancia, a qué hora rindes más y en qué se va el tiempo, con gráficos que se entienden al mirarlos.",
-    "Notas, Rutinas, Logros, Recordatorios y Ajustes rediseñados.",
-    "Chat de Life más claro: las propuestas muestran solo lo que cambia y puedes deshacer un cambio ahí mismo.",
-    "Hoy ya no dice «Todo listo» si te falta registrar una tarea, y cuenta bien los pendientes del día.",
-    "La web estrena la misma imagen, con tu nivel y tu constancia.",
-    "Si habías elegido tu propio color de acento o fondo, se conserva. Exporta una copia desde Ajustes antes de actualizar."
+    "Life en tu pantalla de inicio: un widget que muestra lo que toca ahora, con botón para marcarlo hecho sin abrir la app. Agrégalo desde Más, «Life en tu inicio».",
+    "Háblale a Life: mantén presionado su botón o toca el micrófono del chat. Entiende cosas como «llamar al banco a las 5» y puede leerte la respuesta.",
+    "Tu jardín: cada día en que haces algo crecen plantas y Life gana accesorios que puedes ponerle. Nunca se marchita. Está en Más, «Tu jardín».",
+    "Tu semana, contada por Life: qué hiciste, cómo van tus hábitos y una idea para la próxima. Está en Progreso.",
+    "Si el día se desordena o no cabe todo, Life te propone una salida en Hoy y la aplica con un toque.",
+    "Menos avisos y mejor elegidos, con la voz de Life y sin escribirte mientras duermes. Sus botones responden aunque la app esté cerrada. Si los quieres todos, cámbialo en Ajustes.",
+    "Abre más rápido y usa menos memoria.",
+    "Quien empieza desde cero arma su primer día en un minuto junto a Life.",
+    "La web también estrena el jardín, el resumen de la semana y las propuestas de Life. Exporta una copia desde Ajustes antes de actualizar."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.9.0/LIFEOS-4.9.0-code32-arm64-v8a+x86_64-66724b60-20261223-000528-14169c90-review.apk",
-  "sha256": "14169c906880f7e55ad13bd9dbe1b82440ab5b074ca5fc16addded2c5d22e0ce",
-  "sizeBytes": 54869280
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.10.0/LIFEOS-4.10.0-code33-arm64-v8a+x86_64-e73d8a42-20261223-023924-d15cf181-review.apk",
+  "sha256": "d15cf18180583e1c44102764d5667ae5b3e04b5f4c1aa327d30c534c6a9f219f",
+  "sizeBytes": 53897294
 }
