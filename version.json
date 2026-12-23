@@ -1,8 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "4.10.0",
-  "releaseDate": "2026-12-23T02:39:28Z",
+  "versionCode": 34,
+  "versionName": "4.10.1",
+  "releaseDate": "2026-12-23T04:32:15Z",
   "changelog": [
+    "Los avisos llegan a su hora: Android podía atrasarlos hasta una hora.",
     "Life en tu pantalla de inicio: un widget que muestra lo que toca ahora, con botón para marcarlo hecho sin abrir la app. Agrégalo desde Más, «Life en tu inicio».",
     "Háblale a Life: mantén presionado su botón o toca el micrófono del chat. Entiende cosas como «llamar al banco a las 5» y puede leerte la respuesta.",
     "Tu jardín: cada día en que haces algo crecen plantas y Life gana accesorios que puedes ponerle. Nunca se marchita. Está en Más, «Tu jardín».",
@@ -13,7 +14,7 @@
     "Quien empieza desde cero arma su primer día en un minuto junto a Life.",
     "La web también estrena el jardín, el resumen de la semana y las propuestas de Life. Exporta una copia desde Ajustes antes de actualizar."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.10.0/LIFEOS-4.10.0-code33-arm64-v8a+x86_64-e73d8a42-20261223-023924-d15cf181-review.apk",
-  "sha256": "d15cf18180583e1c44102764d5667ae5b3e04b5f4c1aa327d30c534c6a9f219f",
-  "sizeBytes": 53897294
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.10.1/LIFEOS-4.10.1-code34-arm64-v8a+x86_64-1390c507-20261223-043213-da72d9f2-review.apk",
+  "sha256": "da72d9f286bfb462350567e09c9aab9b2df5af724a7dc48c9092510e8a8e7cfc",
+  "sizeBytes": 53897922
 }
