@@ -1,20 +1,20 @@
 {
-  "versionCode": 35,
-  "versionName": "5.0.0",
-  "releaseDate": "2026-12-23T07:45:09Z",
+  "versionCode": 36,
+  "versionName": "5.1.0",
+  "releaseDate": "2026-12-23T15:49:31Z",
   "changelog": [
-    "Hoy vuelve a ser para organizar tu día: arriba anotas algo y le busca lugar, y justo debajo está tu plan completo, por mañana, tarde y noche.",
-    "«Organizar mi día» te deja elegir qué entra hoy o mañana, te dice qué cambió y se puede deshacer. Ya no llena el día hasta la noche con tareas sin apuro.",
-    "Cada tarea del plan se puede dejar para mañana, mover a otra hora o sacar de hoy. La que estás haciendo ya no se mueve.",
-    "Tareas atrasadas: repártelas en los próximos días o déjalas sin fecha, todas de una vez.",
-    "Logo nuevo de LifeOS. Life sigue contigo como asistente, pero ya no ocupa el lugar del logo ni aparece repetida.",
-    "Life pone cada cosa a la hora que le digas, la suma al plan de hoy y ya no repite propuestas de mensajes anteriores.",
-    "Más tuya: tres íconos para la app, tema automático, el menú de abajo con las pantallas que elijas, cuánto llenar tu día y qué ver en Hoy.",
-    "Hábitos, Calendario y Más, más simples y con menos botones. El fondo ya no pasa por detrás de los textos.",
-    "Más liviana y fluida: usa menos memoria, pesa menos y la lista de Tareas ya no se traba.",
-    "La web muestra el mismo plan que tu teléfono y también deja sumar o sacar tareas de hoy. Exporta una copia desde Ajustes antes de actualizar."
+    "Lo que cambias en la web llega al teléfono al momento, aunque LifeOS esté cerrado. Android muestra un aviso silencioso mientras escucha; se apaga en Más, LifeOS en la web.",
+    "Hoy empieza en tu jardín: el cielo de la hora real, lo que has hecho crecer y un brote por cada cosa de hoy, que florece cuando la terminas.",
+    "Life dejó la barra de abajo. Ahora vive en el jardín de Hoy y está arriba en cada pantalla.",
+    "La línea de tu día se entiende: va de cuando despiertas a cuando duermes y, si tocas algo, te dice qué es, a qué hora y qué puedes hacer.",
+    "Tu plan está en orden de reloj: lo que ya pasó se guarda en una línea, una marca dice dónde vas y debajo sigue lo que viene.",
+    "Desde Hoy llegas directo a calendario, rutinas, notas, recordatorios y logros. Ajustes está arriba a la derecha.",
+    "Más rápida: cambiar de pantalla y desplazarte le cuesta al teléfono menos de la mitad que antes.",
+    "Al anotar en Hoy el teclado se abre una sola vez y se queda quieto mientras escribes.",
+    "Quince fondos: mar, montañas, bosque, dunas, ciudad, estrellas, cerezos, otoño y más. También se ven en la web.",
+    "Los avisos y botones del widget que se usan con la app cerrada se guardan mucho antes. Life ya no rechaza una tarea por no decir cuánto dura."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v5.0.0/LIFEOS-5.0.0-code35-arm64-v8a+x86_64-7078ca98-20261223-074507-5f27a6d2-review.apk",
-  "sha256": "5f27a6d24bf4f34aa32978e23aaffa6ff5c27abc84061b8ef16b4cf8489b46b8",
-  "sizeBytes": 49930051
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v5.1.0/LIFEOS-5.1.0-code36-arm64-v8a+x86_64-9625dd02-20261223-154927-af29a7e4-review.apk",
+  "sha256": "af29a7e4fcdb87bee9af6df9a69075bf116fe0ef66fd13ac60605e8de83e9d27",
+  "sizeBytes": 49984983
 }
