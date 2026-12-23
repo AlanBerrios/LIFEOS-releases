@@ -1,20 +1,20 @@
 {
-  "versionCode": 34,
-  "versionName": "4.10.1",
-  "releaseDate": "2026-12-23T04:32:15Z",
+  "versionCode": 35,
+  "versionName": "5.0.0",
+  "releaseDate": "2026-12-23T07:45:09Z",
   "changelog": [
-    "Los avisos llegan a su hora: Android podía atrasarlos hasta una hora.",
-    "Life en tu pantalla de inicio: un widget que muestra lo que toca ahora, con botón para marcarlo hecho sin abrir la app. Agrégalo desde Más, «Life en tu inicio».",
-    "Háblale a Life: mantén presionado su botón o toca el micrófono del chat. Entiende cosas como «llamar al banco a las 5» y puede leerte la respuesta.",
-    "Tu jardín: cada día en que haces algo crecen plantas y Life gana accesorios que puedes ponerle. Nunca se marchita. Está en Más, «Tu jardín».",
-    "Tu semana, contada por Life: qué hiciste, cómo van tus hábitos y una idea para la próxima. Está en Progreso.",
-    "Si el día se desordena o no cabe todo, Life te propone una salida en Hoy y la aplica con un toque.",
-    "Menos avisos y mejor elegidos, con la voz de Life y sin escribirte mientras duermes. Sus botones responden aunque la app esté cerrada. Si los quieres todos, cámbialo en Ajustes.",
-    "Abre más rápido y usa menos memoria.",
-    "Quien empieza desde cero arma su primer día en un minuto junto a Life.",
-    "La web también estrena el jardín, el resumen de la semana y las propuestas de Life. Exporta una copia desde Ajustes antes de actualizar."
+    "Hoy vuelve a ser para organizar tu día: arriba anotas algo y le busca lugar, y justo debajo está tu plan completo, por mañana, tarde y noche.",
+    "«Organizar mi día» te deja elegir qué entra hoy o mañana, te dice qué cambió y se puede deshacer. Ya no llena el día hasta la noche con tareas sin apuro.",
+    "Cada tarea del plan se puede dejar para mañana, mover a otra hora o sacar de hoy. La que estás haciendo ya no se mueve.",
+    "Tareas atrasadas: repártelas en los próximos días o déjalas sin fecha, todas de una vez.",
+    "Logo nuevo de LifeOS. Life sigue contigo como asistente, pero ya no ocupa el lugar del logo ni aparece repetida.",
+    "Life pone cada cosa a la hora que le digas, la suma al plan de hoy y ya no repite propuestas de mensajes anteriores.",
+    "Más tuya: tres íconos para la app, tema automático, el menú de abajo con las pantallas que elijas, cuánto llenar tu día y qué ver en Hoy.",
+    "Hábitos, Calendario y Más, más simples y con menos botones. El fondo ya no pasa por detrás de los textos.",
+    "Más liviana y fluida: usa menos memoria, pesa menos y la lista de Tareas ya no se traba.",
+    "La web muestra el mismo plan que tu teléfono y también deja sumar o sacar tareas de hoy. Exporta una copia desde Ajustes antes de actualizar."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v4.10.1/LIFEOS-4.10.1-code34-arm64-v8a+x86_64-1390c507-20261223-043213-da72d9f2-review.apk",
-  "sha256": "da72d9f286bfb462350567e09c9aab9b2df5af724a7dc48c9092510e8a8e7cfc",
-  "sizeBytes": 53897922
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v5.0.0/LIFEOS-5.0.0-code35-arm64-v8a+x86_64-7078ca98-20261223-074507-5f27a6d2-review.apk",
+  "sha256": "5f27a6d24bf4f34aa32978e23aaffa6ff5c27abc84061b8ef16b4cf8489b46b8",
+  "sizeBytes": 49930051
 }
