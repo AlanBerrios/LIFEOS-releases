@@ -1,20 +1,21 @@
 {
-  "versionCode": 36,
-  "versionName": "5.1.0",
-  "releaseDate": "2026-12-23T15:49:31Z",
+  "versionCode": 37,
+  "versionName": "6.0.0",
+  "releaseDate": "2026-12-25T14:13:34Z",
   "changelog": [
-    "Lo que cambias en la web llega al teléfono al momento, aunque LifeOS esté cerrado. Android muestra un aviso silencioso mientras escucha; se apaga en Más, LifeOS en la web.",
-    "Hoy empieza en tu jardín: el cielo de la hora real, lo que has hecho crecer y un brote por cada cosa de hoy, que florece cuando la terminas.",
-    "Life dejó la barra de abajo. Ahora vive en el jardín de Hoy y está arriba en cada pantalla.",
-    "La línea de tu día se entiende: va de cuando despiertas a cuando duermes y, si tocas algo, te dice qué es, a qué hora y qué puedes hacer.",
-    "Tu plan está en orden de reloj: lo que ya pasó se guarda en una línea, una marca dice dónde vas y debajo sigue lo que viene.",
-    "Desde Hoy llegas directo a calendario, rutinas, notas, recordatorios y logros. Ajustes está arriba a la derecha.",
-    "Más rápida: cambiar de pantalla y desplazarte le cuesta al teléfono menos de la mitad que antes.",
-    "Al anotar en Hoy el teclado se abre una sola vez y se queda quieto mientras escribes.",
-    "Quince fondos: mar, montañas, bosque, dunas, ciudad, estrellas, cerezos, otoño y más. También se ven en la web.",
-    "Los avisos y botones del widget que se usan con la app cerrada se guardan mucho antes. Life ya no rechaza una tarea por no decir cuánto dura."
+    "Rekivo: nombre, logo, letra y colores propios, con paisajes y detalles japoneses en toda la app, el widget y la web.",
+    "Elige quién te acompaña: seis mascotas, y le pones el nombre que quieras. Se cambia cuando quieras en Ajustes.",
+    "Los avisos tienen voz, la cara de tu mascota, paisaje, cuenta atrás y sonidos propios.",
+    "«Hecha», «En 15 min», «Más rato» y «Hoy no» funcionan desde el aviso sin abrir la app.",
+    "«Voy atrasado»: reacomoda lo que queda del día. Lo ves antes de aceptar y se puede deshacer.",
+    "Te avisa cuando planeas más de lo que cabe en el día, y aprende cuánto tardas de verdad en cada cosa.",
+    "Arrastra los bloques de tu línea del día para cambiarles la hora.",
+    "Un solo lugar para anotar: escribe «banco mañana 16:00» y Rekivo decide si es tarea, evento, hábito o nota.",
+    "El calendario del teléfono se actualiza solo, también con la app cerrada.",
+    "Cierra el día con un sello y mira cómo cambia tu jardín con las semanas.",
+    "Al quitar un navegador vinculado, el teléfono deja de escuchar a la web de inmediato."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v5.1.0/LIFEOS-5.1.0-code36-arm64-v8a+x86_64-9625dd02-20261223-154927-af29a7e4-review.apk",
-  "sha256": "af29a7e4fcdb87bee9af6df9a69075bf116fe0ef66fd13ac60605e8de83e9d27",
-  "sizeBytes": 49984983
+  "apkUrl": "https://github.com/AlanBerrios/LIFEOS-releases/releases/download/v6.0.0/LIFEOS-6.0.0-code37-arm64-v8a+x86_64-7f078832-20261225-141330-ce26225f-review.apk",
+  "sha256": "ce26225fdb3b8c56a4ed26a63bfd1cb6483932a1d15b7ec04693fc369d4e183e",
+  "sizeBytes": 51182068
 }
